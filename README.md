@@ -33,11 +33,11 @@ In 2021, I made 980 contributions and modified 4,000 lines of code. Check out my
 ## 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [《查拉图斯特拉如是说》36 集视频笔记：重点与重复](https://lucifer.ren/blog/2026/12/30/zarathustra-video-notes/)
 - [BG Client：自己跑的以太坊节点，怎么替别人答请求？](https://lucifer.ren/blog/2026/12/18/web3-bg-client/)
 - [PoS：不挖矿了，谁来出块？](https://lucifer.ren/blog/2026/12/16/web3-pos/)
 - [blob：你的 L2 转账为什么只要几分钱](https://lucifer.ren/blog/2026/11/14/web3-blob/)
 - [MEV 的另一半：合并后的出块拍卖](https://lucifer.ren/blog/2026/11/13/web3-mev-supply-chain/)
-- [DAO：没有老板的公司，以及它怎么被一秒钟搬空](https://lucifer.ren/blog/2026/11/12/web3-dao/)
 <!-- BLOG-POST-LIST:END -->
 
 
